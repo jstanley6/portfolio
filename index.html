@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Jason Stanley — Developer</title>
+  <title>Affordable Website Design &amp; Hosting | Jason Stanley | Coeur d’Alene</title>
   <link rel="canonical" href="https://dev.stanleyresearchgroup.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Jason Stanley | Developer">
-  <meta property="og:description" content="Full-stack web development, technical research, and live website demonstrations by Jason Stanley.">
+  <meta property="og:title" content="Affordable Website Design &amp; Hosting | Jason Stanley">
+  <meta property="og:description" content="Affordable, mobile-friendly websites for local businesses in Coeur d’Alene, Post Falls and Spokane. Transparent starting prices, optional hosting and a direct line to your developer.">
   <meta property="og:url" content="https://dev.stanleyresearchgroup.com/">
   <meta name="twitter:card" content="summary">
 
-  <meta name="description" content="Self-taught developer. U.S. Army veteran. I build full-stack web applications, investigative journalism platforms, and data-driven tools.">
+  <meta name="description" content="Independent web developer serving Coeur d’Alene, Post Falls, Spokane and remote clients. Business websites from $249, optional static hosting from $19/month, and written project quotes.">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
   <style>
     :root {
@@ -50,7 +50,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: var(--bg); color: var(--fg);
-      font-family: var(--sans); font-size: 15px; line-height: 1.6;
+      font-family: var(--sans); font-size: 16px; line-height: 1.6;
     }
 
     /* NAV */
@@ -157,7 +157,7 @@
     .project-gh { font-family: var(--mono); font-size: 11px; color: var(--fg2); text-decoration: none; border: 1px solid var(--border2); padding: 6px 14px; border-radius: 6px; white-space: nowrap; transition: border-color 0.15s, color 0.15s; }
     .project-gh:hover { color: var(--fg); border-color: var(--fg2); }
     .project-body { padding: 20px 28px; }
-    .project-desc { font-size: 14px; color: var(--fg2); line-height: 1.7; margin-bottom: 18px; }
+    .project-desc { font-size: 16px; color: var(--fg2); line-height: 1.7; margin-bottom: 18px; }
     .project-features { list-style: none; display: flex; flex-direction: column; gap: 8px; }
     .project-features li {
       font-family: var(--mono); font-size: 12px; color: var(--fg2);
@@ -178,9 +178,9 @@
     /* ABOUT */
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
     .about-block h3 { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
-    .about-block p { font-size: 14px; color: var(--fg2); line-height: 1.75; }
+    .about-block p { font-size: 16px; color: var(--fg2); line-height: 1.75; }
     .about-block ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .about-block li { font-size: 14px; color: var(--fg2); display: flex; align-items: baseline; gap: 10px; }
+    .about-block li { font-size: 16px; color: var(--fg2); display: flex; align-items: baseline; gap: 10px; }
     .about-block li::before { content: '▸'; color: var(--accent); font-size: 10px; flex-shrink: 0; }
 
     /* CONTACT */
@@ -189,7 +189,7 @@
       border-radius: 8px; padding: 36px; text-align: center;
     }
     .contact-box h3 { font-size: 22px; font-weight: 600; margin-bottom: 10px; }
-    .contact-box p { color: var(--fg2); max-width: 460px; margin: 0 auto 28px; font-size: 14px; line-height: 1.65; }
+    .contact-box p { color: var(--fg2); max-width: 460px; margin: 0 auto 28px; font-size: 16px; line-height: 1.65; }
     .contact-email { font-family: var(--mono); font-size: 16px; color: var(--accent); margin-bottom: 24px; }
     .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
 
@@ -208,13 +208,19 @@
     .work-card-desc { font-size: 12.5px; color: var(--fg2); line-height: 1.65; }
 
     /* LOCAL BUSINESS */
-    .pkg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .pkg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; margin-bottom: 20px; }
+    .pricing-note { color: var(--fg2); font-size: 14px; line-height: 1.65; margin: 0 0 24px; max-width: 72ch; }
+    .pricing-note strong { color: var(--fg); }
+    .hosting-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; margin: 16px 0 20px; }
+    .hosting-options h3 { font-size: 17px; margin-bottom: 4px; }
+    .hosting-options p { font-size: 15px; color: var(--fg2); }
+    .pricing-heading { margin-top: 30px; font-size: 20px; }
     .pkg { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px; }
     .pkg.featured { border-color: var(--accent); }
     .pkg-name { font-family: var(--mono); font-size: 12px; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
     .pkg-price { font-size: 26px; font-weight: 600; margin-bottom: 4px; }
     .pkg-price small { font-size: 13px; color: var(--fg2); font-weight: 400; }
-    .pkg ul { margin: 12px 0 0 18px; color: var(--fg2); font-size: 13.5px; line-height: 1.7; }
+    .pkg ul { margin: 12px 0 0 18px; color: var(--fg2); font-size: 15px; line-height: 1.65; }
     .sample-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 28px; }
     .sample-row a { font-family: var(--mono); font-size: 12px; color: var(--fg); text-decoration: none; background: var(--surface); border: 1px solid var(--border2); border-radius: 6px; padding: 9px 14px; }
     .sample-row a:hover { border-color: var(--accent); }
@@ -243,6 +249,7 @@
       .project-head { flex-direction: column; }
     }
   </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Small business website design and optional hosting","serviceType":"Website design and development","url":"https://dev.stanleyresearchgroup.com/#local","provider":{"@type":"Person","name":"Jason Stanley","url":"https://dev.stanleyresearchgroup.com/"},"areaServed":[{"@type":"City","name":"Coeur d'Alene"},{"@type":"City","name":"Post Falls"},{"@type":"City","name":"Spokane"}],"description":"Independent website design and development for local businesses, with optional hosting and managed care. Written quotes disclose scope and additional costs."}</script>
 </head>
 <body>
 
@@ -260,18 +267,18 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-tag">Coeur d'Alene · Spokane · remote</div>
-  <h1>Websites that<br>bring in<br><span class="hl">local customers.</span></h1>
-  <p class="hero-sub">I build fast, mobile-friendly sites for local businesses, plus full-stack apps and a live Google Play app. Fixed prices, a free homepage mockup, and ongoing care so your site never goes stale.</p>
+  <div class="hero-tag">Coeur d'Alene · Post Falls · Spokane · remote</div>
+  <h1>Affordable websites for<br><span class="hl">local businesses.</span></h1>
+  <p class="hero-sub">I'm Jason Stanley, an independent web developer. Get a professional, mobile-friendly website without agency pricing. Work directly with me for design, development, launch and optional hosting, with a written quote before any paid work.</p>
   <div class="hero-creds">
     <span class="cred-chip">U.S. Army Veteran</span>
-    <span class="cred-chip">A.S. Software Development</span>
+    <span class="cred-chip">A.A.S. Software Development</span>
     <span class="cred-chip">3 Live Production Projects</span>
     <span class="cred-chip">React · Node · Supabase</span>
     <span class="cred-chip">Mobile app on Google Play</span>
   </div>
   <div class="hero-actions">
-    <a href="#local" class="btn-primary">See Packages</a>
+    <a href="#local" class="btn-primary">See Website Prices</a>
     <a href="#projects" class="btn-ghost">See My Work ↓</a>
   </div>
 </section>
@@ -295,53 +302,59 @@
 <!-- LOCAL BUSINESS -->
 <section class="section" id="local">
   <div class="section-eyebrow">For local businesses</div>
-  <h2>Websites for Local Business</h2>
-  <p class="section-intro">Plumbers, salons, restaurants, contractors, shops: if customers can't find you or your site is hard to use on a phone, you're losing calls. Simple fixed pricing, no surprises.</p>
+  <h2>Website design and hosting prices</h2>
+  <p class="section-intro">For contractors, salons, restaurants, shops and other independent businesses in North Idaho and Eastern Washington. Start with a website that makes it easy for customers to find your services, call you and request a quote.</p>
   <div class="pkg-grid">
     <div class="pkg">
       <div class="pkg-name">Starter</div>
-      <div class="pkg-price">$350–$500 <small>one time</small></div>
+      <div class="pkg-price">$249 <small>starting at · one time</small></div>
       <ul>
         <li>1-page mobile-first site</li>
         <li>Services, hours, map, click-to-call</li>
-        <li>Contact form</li>
-        <li>Google Business Profile tune-up</li>
+        <li>Contact button or email inquiry</li>
+        <li>One revision round using your supplied content</li>
       </ul>
     </div>
     <div class="pkg featured">
       <div class="pkg-name">Plus</div>
-      <div class="pkg-price">$750–$1,200 <small>one time</small></div>
+      <div class="pkg-price">$499 <small>starting at · one time</small></div>
       <ul>
-        <li>4–5 pages and photo gallery</li>
-        <li>Booking or quote-request link</li>
-        <li>Basic local SEO</li>
-        <li>Everything in Starter</li>
+        <li>Up to four standard pages</li>
+        <li>Services, gallery and contact details</li>
+        <li>Basic on-page local SEO</li>
+        <li>One revision round using your supplied content</li>
       </ul>
     </div>
     <div class="pkg">
-      <div class="pkg-name">Care plan</div>
-      <div class="pkg-price">$40 <small>per month</small></div>
+      <div class="pkg-name">Custom development</div>
+      <div class="pkg-price">Quoted <small>per project</small></div>
       <ul>
-        <li>Hosting and domain renewal</li>
-        <li>Small edits (up to 30 min/mo)</li>
-        <li>Uptime checks</li>
-        <li>Cancel any time</li>
+        <li>More pages, custom functionality or online stores</li>
+        <li>Booking integrations and databases</li>
+        <li>Project-specific scope and costs</li>
       </ul>
     </div>
   </div>
+  <p class="pricing-note"><strong>How pricing works:</strong> Starting prices apply to the listed scope and client-supplied copy, photos and business information. A 50% project deposit is due after scope approval; the remainder is due before launch. Extra work is quoted separately. No purchase is required for an initial consultation.</p>
+  <h3 class="pricing-heading">Optional hosting and ongoing care</h3>
+  <div class="hosting-options">
+    <div class="pkg"><h3>Static hosting</h3><div class="pkg-price">$19 <small>starting at / month</small></div><p>For a simple, low-traffic static website. HTTPS, hosting and basic availability checks. Content changes are billed separately.</p></div>
+    <div class="pkg"><h3>Managed care</h3><div class="pkg-price">$39 <small>starting at / month</small></div><p>Static hosting, availability checks and up to 15 minutes of minor content edits each month. Larger updates are quoted separately.</p></div>
+  </div>
+  <p class="pricing-note">Hosting is billed in advance. Domain registration and renewal, paid integrations, email delivery and unusually high resource usage are separate, disclosed costs. You can use your own domain or hosting; I will never order a paid service without approval. Dynamic sites receive a separate hosting quote. Monthly plans can be canceled before the next billing period.</p>
   <div class="sample-row">
     <a href="/samples/plumbing.html">Sample: plumbing company →</a>
     <a href="/samples/salon.html">Sample: hair salon →</a>
     <a href="/samples/restaurant.html">Sample: restaurant →</a>
   </div>
-  <a class="btn-primary" href="mailto:jasonstanleyweb@outlook.com?subject=Free%20homepage%20mockup&body=Business%20name%3A%0AWebsite%20(if%20any)%3A%0AWhat%20I%20need%3A%0A">Get a free homepage mockup</a>
+  <a class="btn-primary" href="mailto:jasonstanleyweb@outlook.com?subject=Website%20design%20quote&body=Business%20name%3A%0AWebsite%20(if%20any)%3A%0ACity%3A%0AWhat%20I%20need%3A%0A">Request a free quote</a>
 </section>
 
 <!-- PROJECTS -->
 <section class="section" id="projects">
   <div class="section-eyebrow">Work</div>
   <h2>Selected Projects</h2>
-  <p class="section-intro">Published products and active development projects, with their current status clearly identified.</p>
+  <p class="section-intro">Published products and active development projects, with their current status clearly identified. My independent app and game development projects are under Resonant Works.</p>
 
   <div class="projects">
 
@@ -353,6 +366,7 @@
           <a href="https://play.google.com/store/apps/details?id=com.resonanthealth.serenova" target="_blank" rel="noopener" class="project-url">Google Play ↗</a>
           <div class="project-badges">
             <span class="pbadge pbadge-live">Live on Google Play</span>
+            <span class="pbadge pbadge-html">Resonant Works</span>
             <span class="pbadge pbadge-rn">React Native / Expo</span>
             <span class="pbadge pbadge-node">Node / Express</span>
           </div>
@@ -438,6 +452,7 @@
           <div class="project-title">Reign of the Abyss: The Fall of Haven</div>
           <div class="project-badges">
             <span class="pbadge pbadge-react">In development</span>
+            <span class="pbadge pbadge-html">Resonant Works</span>
             <span class="pbadge pbadge-html">Unity / C#</span>
             <span class="pbadge pbadge-node">PC / mobile target</span>
           </div>
@@ -484,7 +499,7 @@
     <div class="work-card">
       <div class="work-card-icon">🏗️</div>
       <div class="work-card-title">Full ownership</div>
-      <div class="work-card-desc">I handle the whole job: design, code, hosting, domain and upkeep. One person to call, no handoffs.</div>
+      <div class="work-card-desc">I handle design, code and launch directly. Domain and hosting arrangements are agreed in writing, with clear ownership and no unnecessary handoffs.</div>
     </div>
     <div class="work-card">
       <div class="work-card-icon">📦</div>
@@ -494,7 +509,7 @@
     <div class="work-card">
       <div class="work-card-icon">💬</div>
       <div class="work-card-title">Clear communication</div>
-      <div class="work-card-desc">Fixed prices up front, plain-English updates, and a free mockup before you commit.</div>
+      <div class="work-card-desc">Written scope and prices up front, plain-English updates, and a free initial consultation before you commit.</div>
     </div>
   </div>
 </section>
@@ -525,13 +540,12 @@
 <section class="section" id="contact">
   <div class="contact-box">
     <h3>Let's work together</h3>
-    <p>Tell me about your business and I'll send a free homepage mockup, no obligation. Also available for freelance and remote web projects.</p>
+    <p>Tell me about your business and what you need. I’ll send a clear written quote so you can decide without pressure. Also available for freelance and remote web projects.</p>
     <div class="contact-email">jasonstanleyweb@outlook.com</div>
     <div class="contact-links">
       <a href="mailto:jasonstanleyweb@outlook.com" class="btn-primary">Send an Email</a>
       <a href="https://github.com/jstanley6" target="_blank" rel="noopener" class="btn-ghost">GitHub ↗</a>
       <a href="https://www.linkedin.com/in/jasonstanl3y/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn ↗</a>
-      <a href="https://www.turing.com" target="_blank" rel="noopener" class="btn-ghost">Turing ↗</a>
     </div>
   </div>
 </section>
