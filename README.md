@@ -1,6 +1,16 @@
 # Jason Stanley — Developer Portfolio
 
-A personal software development portfolio and showcase of web projects. The site presents selected product work, development services, technical skills, and demonstration websites for local businesses.
+A deployed software development portfolio showcasing web projects, technical skills, and demonstration websites for local businesses.
+
+## Live portfolio and project previews
+
+**[View the live developer portfolio](https://dev.stanleyresearchgroup.com/)** (Railway-hosted)
+
+- [Plumbing and heating sample](https://dev.stanleyresearchgroup.com/samples/plumbing.html)
+- [Restaurant sample](https://dev.stanleyresearchgroup.com/samples/restaurant.html)
+- [Salon sample](https://dev.stanleyresearchgroup.com/samples/salon.html)
+
+These are demonstration sites, not claims of commissioned client work. The production homepage and all three preview routes returned HTTP 200 in a direct check on December 27, 2026.
 
 ## Technology
 
@@ -8,7 +18,7 @@ A personal software development portfolio and showcase of web projects. The site
 - Node.js with Express
 - Static demonstration pages served from `samples/`
 
-## Run locally
+## Run locally (optional developer setup)
 
 Install Node.js and npm, then run:
 
@@ -37,7 +47,7 @@ The sample sites are demonstrations, not claims of commissioned client work.
 
 ## Validation and maintenance
 
-The Express entry point passes `node --check server.js`. Dependency installation, live route smoke tests, responsive layout, accessibility, and deployment verification remain separate checks. There is currently no automated test script in the package manifest.
+The Express entry point passes `node --check server.js`. Local HTTP smoke tests passed for the homepage and three demonstration pages. The Railway deployment was verified successful and the live routes returned HTTP 200 on December 27, 2026. The production dependency audit reported zero vulnerabilities after compatible lockfile updates. Responsive layout and accessibility require separate browser testing. There is currently no automated test script in the package manifest.
 
 Before publishing updates, review public contact details, check external links and example pages, test on desktop and mobile, and avoid including credentials or proprietary project source.
 
