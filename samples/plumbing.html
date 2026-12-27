@@ -38,9 +38,9 @@
 <section>
   <h2>Request a quote</h2>
   <form onsubmit="event.preventDefault(); alert('This is a sample form.');">
-    <input placeholder="Your name" required>
-    <input type="tel" placeholder="Phone number" required>
-    <textarea rows="4" placeholder="What do you need help with?"></textarea>
+    <input aria-label="Your name" placeholder="Your name" required>
+    <input type="tel" aria-label="Phone number" placeholder="Phone number" required>
+    <textarea rows="4" aria-label="What do you need help with?" placeholder="What do you need help with?"></textarea>
     <button>Send request</button>
   </form>
 </section>
