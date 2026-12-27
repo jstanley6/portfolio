@@ -193,14 +193,12 @@
     .cs-label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); padding-top: 2px; }
     .cs-text { font-size: 12.5px; color: var(--fg2); line-height: 1.65; }
 
-    /* AI SECTION */
-    .ai-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
-    .ai-card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px; }
-    .ai-card-icon { font-size: 22px; margin-bottom: 10px; }
-    .ai-card-title { font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--fg); margin-bottom: 6px; }
-    .ai-card-desc { font-size: 12.5px; color: var(--fg2); line-height: 1.65; }
-    .stack-item-ai { border-color: rgba(88,166,255,0.35); background: rgba(88,166,255,0.05); }
-    .stack-item-ai .stack-name { color: var(--accent); }
+    /* WORK APPROACH */
+    .work-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+    .work-card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px; }
+    .work-card-icon { font-size: 22px; margin-bottom: 10px; }
+    .work-card-title { font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--fg); margin-bottom: 6px; }
+    .work-card-desc { font-size: 12.5px; color: var(--fg2); line-height: 1.65; }
 
     /* LOCAL BUSINESS */
     .pkg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 28px; }
@@ -247,7 +245,7 @@
     <a href="#local">Local Business</a>
     <a href="#projects">Projects</a>
     <a href="#stack">Stack</a>
-    <a href="#ai">How I Work</a>
+    <a href="#work-approach">How I Work</a>
     <a href="#about">About</a>
     <a href="#contact" class="nav-hire">Hire Me</a>
   </div>
@@ -335,8 +333,8 @@
 <!-- PROJECTS -->
 <section class="section" id="projects">
   <div class="section-eyebrow">Work</div>
-  <h2>Production Projects</h2>
-  <p class="section-intro">Live, deployed, and used by real people. Not tutorials or side projects.</p>
+  <h2>Selected Projects</h2>
+  <p class="section-intro">Published products and active development projects, with their current status clearly identified.</p>
 
   <div class="projects">
 
@@ -377,7 +375,7 @@
             <span class="pbadge pbadge-supabase">Supabase</span>
           </div>
         </div>
-        <a href="https://github.com/jstanley6/kcgovcorruption-site" target="_blank" rel="noopener" class="project-gh">GitHub ↗</a>
+        <span class="project-gh">Private source</span>
       </div>
       <div class="project-body">
         <div class="case-study">
@@ -426,6 +424,28 @@
       </div>
     </div>
 
+    <!-- GAME DEVELOPMENT -->
+    <div class="project-card">
+      <div class="project-head">
+        <div>
+          <div class="project-title">Reign of the Abyss: The Fall of Haven</div>
+          <div class="project-badges">
+            <span class="pbadge pbadge-react">In development</span>
+            <span class="pbadge pbadge-html">Unity / C#</span>
+            <span class="pbadge pbadge-node">PC / mobile target</span>
+          </div>
+        </div>
+        <span class="project-gh">Private source</span>
+      </div>
+      <div class="project-body">
+        <div class="case-study">
+          <div class="cs-block"><span class="cs-label">Focus</span><span class="cs-text">Original strategy game combining naval exploration, land operations, base development and resource management.</span></div>
+          <div class="cs-block"><span class="cs-label">Engineering</span><span class="cs-text">Unity gameplay systems, deterministic encounter rules, persistent progression, modular asset integration and automated regression fixtures.</span></div>
+          <div class="cs-block"><span class="cs-label">Status</span><span class="cs-text">Active development; editor acceptance and integration testing are in progress. No public game release is claimed.</span></div>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -433,7 +453,7 @@
 <section class="section" id="stack">
   <div class="section-eyebrow">Skills</div>
   <h2>What I Work With</h2>
-  <p class="section-intro">Everything below has been used in a live production app, not just a tutorial.</p>
+  <p class="section-intro">Technologies used across published products, coursework, and active development projects.</p>
   <div class="stack-grid">
     <div class="stack-item"><div class="stack-icon">⚛️</div><div class="stack-name">React</div><div class="stack-level">SPA, routing, hooks, component architecture</div></div>
     <div class="stack-item"><div class="stack-icon">🟨</div><div class="stack-name">JavaScript</div><div class="stack-level">ES6+, async/await, DOM manipulation</div></div>
@@ -444,29 +464,30 @@
     <div class="stack-item"><div class="stack-icon">🐙</div><div class="stack-name">Git / GitHub</div><div class="stack-level">Branching, commits, push/pull, repo management</div></div>
     <div class="stack-item"><div class="stack-icon">📱</div><div class="stack-name">Responsive Design</div><div class="stack-level">Mobile-first, media queries, safe-area insets</div></div>
     <div class="stack-item"><div class="stack-icon">🌐</div><div class="stack-name">DNS / Domains</div><div class="stack-level">Namecheap, Railway, CNAME, subdomain config</div></div>
+    <div class="stack-item"><div class="stack-icon">🎮</div><div class="stack-name">Unity / C#</div><div class="stack-level">Game systems, asset integration, editor testing</div></div>
   </div>
 </section>
 
 <!-- HOW I WORK -->
-<section class="section" id="ai">
+<section class="section" id="work-approach">
   <div class="section-eyebrow">Approach</div>
   <h2>How I Work</h2>
   <p class="section-intro">What you can expect when we work together.</p>
-  <div class="ai-grid">
-    <div class="ai-card">
-      <div class="ai-card-icon">🏗️</div>
-      <div class="ai-card-title">Full ownership</div>
-      <div class="ai-card-desc">I handle the whole job: design, code, hosting, domain and upkeep. One person to call, no handoffs.</div>
+  <div class="work-grid">
+    <div class="work-card">
+      <div class="work-card-icon">🏗️</div>
+      <div class="work-card-title">Full ownership</div>
+      <div class="work-card-desc">I handle the whole job: design, code, hosting, domain and upkeep. One person to call, no handoffs.</div>
     </div>
-    <div class="ai-card">
-      <div class="ai-card-icon">📦</div>
-      <div class="ai-card-title">Real deliverables</div>
-      <div class="ai-card-desc">Everything I build ships to production. Live URLs, real users, real data, not demos.</div>
+    <div class="work-card">
+      <div class="work-card-icon">📦</div>
+      <div class="work-card-title">Real deliverables</div>
+      <div class="work-card-desc">I distinguish live products, demonstrations and work in progress, and deliver documented, testable results.</div>
     </div>
-    <div class="ai-card">
-      <div class="ai-card-icon">💬</div>
-      <div class="ai-card-title">Clear communication</div>
-      <div class="ai-card-desc">Fixed prices up front, plain-English updates, and a free mockup before you commit.</div>
+    <div class="work-card">
+      <div class="work-card-icon">💬</div>
+      <div class="work-card-title">Clear communication</div>
+      <div class="work-card-desc">Fixed prices up front, plain-English updates, and a free mockup before you commit.</div>
     </div>
   </div>
 </section>
@@ -502,7 +523,7 @@
     <div class="contact-links">
       <a href="mailto:jasonstanleyweb@outlook.com" class="btn-primary">Send an Email</a>
       <a href="https://github.com/jstanley6" target="_blank" rel="noopener" class="btn-ghost">GitHub ↗</a>
-      <a href="https://arc.dev" target="_blank" rel="noopener" class="btn-ghost">Arc.dev ↗</a>
+      <a href="https://www.linkedin.com/in/jasonstanl3y/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn ↗</a>
       <a href="https://www.turing.com" target="_blank" rel="noopener" class="btn-ghost">Turing ↗</a>
     </div>
   </div>
